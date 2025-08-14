@@ -1,4 +1,4 @@
-```asm
+```gas
 /*
  * RedactedOS Boot Sequence (ARM64)
  * This file contains the low-level startup code for the kernel.
