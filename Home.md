@@ -6,4 +6,4 @@ Do not upstream these docs as they're written or assisted by AI and upstream dis
 
 ## Early Boot
 
-- [boot.S]() - Low-level startup code
+- [boot.S](https://github.com/codebrainz/RedactedOS/wiki/boot.S-%E2%80%90-Low%E2%80%90level-startup-code) - Low-level startup code
